@@ -1,0 +1,126 @@
+{
+ "sections": [
+  {
+   "title": "Maps, measurements and painting",
+   "rows": [
+    [
+     "Plans of 1848 to 1850, 1888 to 1889, 1915 to 1916 and about 1955",
+     "https://maps.nls.uk/",
+     "Ordnance Survey, reproduced with the permission of the National Library of Scotland, changed",
+     "CC BY 4.0"
+    ],
+    [
+     "Plan of 1809",
+     "https://commons.wikimedia.org/wiki/File:A_Plan_of_Manchester_and_Salford,_published_by_Rand_W._Dean_1809_-_btv1b8443186z.jpg",
+     "R. & W. Dean. Bibliothèque nationale de France",
+     "Public domain"
+    ],
+    [
+     "Map of about 1650",
+     "https://commons.wikimedia.org/wiki/File:Map_of_manchester_circa_1650.jpg",
+     "Unknown",
+     "Public domain"
+    ],
+    [
+     "Manchester from Kersal Moor, 1852",
+     "https://commons.wikimedia.org/wiki/File:Wyld,_William_-_Manchester_from_Kersal_Moor,_with_rustic_figures_and_goats_-_Google_Art_Project.jpg",
+     "William Wyld",
+     "Public domain"
+    ],
+    [
+     "Heights by laser, 2002 to 2020",
+     "https://environment.data.gov.uk/survey",
+     "© Environment Agency copyright and/or database right 2022",
+     "Open Government Licence v3.0"
+    ],
+    [
+     "Buildings, streets, trees and water of today",
+     "https://www.openstreetmap.org/copyright",
+     "© OpenStreetMap contributors",
+     "ODbL"
+    ],
+    [
+     "Years of buildings",
+     "https://www.wikidata.org",
+     "OpenStreetMap and Wikidata",
+     "ODbL, CC0"
+    ],
+    [
+     "Colors of the land around the city",
+     "https://dataspace.copernicus.eu",
+     "Contains modified Copernicus Sentinel data 2020",
+     "Free and open"
+    ]
+   ]
+  },
+  {
+   "title": "Stories",
+   "rows": [
+    [
+     "The stories and the texts about the places",
+     "https://en.wikipedia.org/wiki/Manchester",
+     "Written in our own words, mostly after the Wikipedia articles that each of them links to",
+     "The articles: CC BY-SA 4.0"
+    ]
+   ]
+  },
+  {
+   "title": "Software and networks",
+   "rows": [
+    [
+     "TornadoVM",
+     "https://www.tornadovm.org",
+     "Runs the Java code that draws each picture on the graphics card",
+     ""
+    ],
+    [
+     "Quarkus",
+     "https://quarkus.io",
+     "The server",
+     ""
+    ],
+    [
+     "jitNN",
+     "https://github.com/beestream-ai/jitNN",
+     "Ran the image network in Java",
+     ""
+    ],
+    [
+     "FLUX.2 klein 4B",
+     "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+     "By Black Forest Labs. Made the pictures of the walls",
+     ""
+    ],
+    [
+     "jinfer",
+     "https://github.com/qxoticai/qxotic",
+     "Ran the voice network in Java",
+     ""
+    ],
+    [
+     "Kokoro",
+     "https://huggingface.co/hexgrad/Kokoro-82M",
+     "The voice of the narrator. It is synthetic",
+     ""
+    ],
+    [
+     "FXAA",
+     "https://en.wikipedia.org/wiki/Fast_approximate_anti-aliasing",
+     "Smooth edges, after a method by Timothy Lottes",
+     ""
+    ]
+   ]
+  },
+  {
+   "title": "Music",
+   "rows": [
+    [
+     "Background music",
+     "",
+     "Written for this demo, note by note, and played by a computer. It is not music from Manchester or from any of these times",
+     ""
+    ]
+   ]
+  }
+ ]
+}
