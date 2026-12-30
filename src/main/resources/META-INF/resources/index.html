@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manchester since 1650</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="paper">
+<canvas id="picture" width="1800" height="1008" aria-label="The city of Manchester"></canvas>
+<canvas id="before" width="1800" height="1008" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="stops"></div>
+<button id="handle" aria-label="Move the window" hidden></button>
+<figure id="then-there" hidden><img alt=""><figcaption><input type="range" min="0" max="1" step="0.01" value="1" aria-label="From our drawing to the photo"><p></p><button>Close the photo</button></figcaption></figure>
+<header>
+  <h1>Manchester</h1>
+  <p id="year">About 1650</p>
+  <p id="street"></p>
+</header>
+<p id="then" hidden></p>
+<div id="corner"><section id="tech" aria-label="Technology">
+  <p id="gpu"></p>
+  <dl>
+    <dt>Pictures</dt><dd><a href="https://www.tornadovm.org" target="_blank" rel="noopener">TornadoVM</a>, <span id="backend"></span></dd>
+    <dt>Java</dt><dd>In your browser, with <a href="https://teavm.org" target="_blank" rel="noopener">TeaVM</a>. No server</dd>
+    <dt>Walls</dt><dd><a href="https://github.com/beestream-ai/jitNN" target="_blank" rel="noopener">jitNN</a>, FLUX.2 klein</dd>
+    <dt>Voice</dt><dd><a href="https://github.com/qxoticai/qxotic" target="_blank" rel="noopener">jinfer</a>, Kokoro</dd>
+    <dt>Now</dt><dd id="speed"></dd>
+  </dl>
+</section><canvas id="little" width="360" height="360" aria-label="Map of today. Click to go there"></canvas><button id="photo" hidden><img alt=""><span></span></button><p id="hint"></p></div>
+<aside id="pane" aria-label="About this place" hidden>
+  <button id="close" aria-label="Close">×</button>
+  <p id="when"></p><h2></h2>
+  <div id="first"></div>
+  <p id="story"></p><p id="extra"></p>
+  <dl></dl>
+  <div id="pictures"></div>
+  <ul id="links"></ul>
+</aside>
+<div id="wheel" hidden><button data-key="w" aria-label="Ahead">▲</button><button data-key="q" aria-label="Turn left">◀</button><button data-key="s" aria-label="Back">▼</button><button data-key="e" aria-label="Turn right">▶</button></div>
+<div id="start">
+  <p>Four hundred years of one city. Real maps, laser measurements, and the stories of its people.</p>
+  <div><button id="begin">Watch the film</button><button id="explore">Drive through the streets</button></div>
+</div>
+<footer>
+  <div id="words">
+    <p id="caption" aria-live="polite"></p>
+    <ul id="legend">
+      <li id="mapped">Mapped</li>
+      <li id="painted">Painted</li>
+      <li id="measured">Measured</li>
+      <li id="known">Year known</li>
+      <li id="drawn">Our drawing</li>
+      <li id="guess">A guess</li>
+    </ul>
+  </div>
+  <div id="film"><input id="at" type="range" min="0" max="100" step="0.05" value="0" aria-label="Time in the film"><div id="ticks"></div></div>
+  <div id="times" hidden><input id="time" type="range" min="0" max="7" step="0.01" value="7" aria-label="Year in the city"><div id="years"></div></div>
+  <nav>
+    <button id="play">Watch the film</button>
+    <button id="drive" aria-pressed="false">Drive</button>
+    <button id="fly" aria-pressed="false">Fly</button>
+    <select id="window" aria-label="Look into another time"><option value="0">One time</option><option value="1">Two times, side by side</option><option value="2">A lens into another time</option></select>
+    <select id="other" aria-label="The other time" hidden></select>
+    <button id="night" aria-pressed="false">Night</button>
+    <select id="stories" aria-label="Stories"><option value="">Stories</option></select>
+    <a id="real" target="_blank" rel="noopener" hidden>Real street in Street View</a>
+    <button id="names" aria-pressed="false">Names</button>
+    <button id="voice" aria-pressed="true">Voice on</button>
+    <button id="music" aria-pressed="true">Music on</button>
+    <button id="info" aria-pressed="true">Info on</button>
+    <button id="about">What is real?</button>
+    <button id="thanks">Credits</button>
+  </nav>
+</footer>
+<dialog id="more">
+  <h2>What is real?</h2>
+  <dl>
+    <dt>Mapped</dt>
+    <dd>Five old maps show where the houses stood: about 1650, 1809, 1848 to 1850, 1888 to 1889, and about 1955. We traced the houses of 1650 by hand. In the other maps a program finds them. It misses some, and sometimes takes a yard for a house. The two oldest maps are not exact, so we bent them until places that we know from both maps meet. They can still be 10 to 30 m off. Four sheets of 1889 are missing, with the cathedral and Castlefield. A map from 1915 to 1916 fills these gaps. A few sheets of the map of about 1955 are newer, up to 1971.</dd>
+    <dt>Measured</dt>
+    <dd>The ground and the city of 2002 and 2020, by laser from a plane. Each square meter has one height. The ground has today's shape at all times, also in 1650.</dd>
+    <dt>Year known</dt>
+    <dd>The buildings that are red from above. Their years come from OpenStreetMap and Wikidata, and we did not check each of them. They appear in that year, but in the shape that the laser measured.</dd>
+    <dt>Painted</dt>
+    <dd>"Manchester from Kersal Moor" by William Wyld, 1852. Where he stood is our estimate.</dd>
+    <dt>Shapes of houses</dt>
+    <dd>Walls follow the outlines on the maps. Roofs of 2002 and 2020 are flat surfaces, laid through the heights that the laser measured. Small things such as chimneys and statues are missing or simple. Roofs before 2002 are a guess. Far from the center, houses are plain blocks.</dd>
+    <dt>Our drawing</dt>
+    <dd>In the streets, everything on the walls and on the ground: walls, windows, doors, shops, cobbles, road lines, puddles, light and weather. The walls are 24 pictures from an image network, in the styles of Manchester's houses. Each house gets one that fits its time, height and use. It does not show how that house really looks, except for the buildings below. The street names are those of today, also in the past.</dd>
+    <dt>Rebuilt from photos</dt>
+    <dd>66 buildings have walls made after a real photo, among them the Town Hall, the Central Library, the John Rylands Library, the Midland Hotel, the Refuge Building and the Royal Exchange. The credits list all of them. An image network made a straight front from each photo and filled in what the photo does not show. So windows and ornaments are not exact, and all sides of a building look the same. Its size is measured.</dd>
+    <dt>Depth and light</dt>
+    <dd>Windows sit back in the walls, and ledges stand out. An image network estimated this from the picture of each wall; nobody measured it. The light is calculated: the sun with its shadows, the sky, and the light that comes back from other houses. The sun always stands in the same place, and in dark streets the picture gets brighter, like an eye that gets used to it.</dd>
+    <dt>A guess</dt>
+    <dd>The heights of nearly all houses before 2002. Only blocks of 1889 and 1955 that look the same in 2002 have a measured height. Of buildings newer than 2020, some have their height or number of floors on the map, the others get 9 m. Between two maps we do not know when a house came or went, so new ones rise and old ones sink bit by bit.</dd>
+    <dt>The stories</dt>
+    <dd>We wrote them in our own words, mostly from Wikipedia, which can have mistakes. Each stop links to its article.</dd>
+    <dt>Street photos</dt>
+    <dd>Real photos by people who share them, from Panoramax and Geograph. Blue dots on the small map show where they are. Click the photo to stand in it. Place and direction come from the photographer, so it does not fit exactly.</dd>
+    <dt>Street View</dt>
+    <dd>For all other streets, a button opens the real street in Google Street View, near the same place and in the same direction. That is a page of Google, and it gets the place that you look at. Nothing from Google is in this demo.</dd>
+  </dl>
+  <p><button id="sources" type="button">Credits and sources</button></p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+<dialog id="credits" aria-labelledby="creditstitle"><h2 id="creditstitle" tabindex="-1">Credits and sources</h2><div></div><form method="dialog"><button>Close</button></form></dialog>
+<p id="loading">Unrolling the old maps</p>
+<script src="app.js"></script>
+</body>
+</html>

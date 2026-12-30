@@ -1,0 +1,4 @@
+# What the browser version of this demo does differently. Visitors can read it on the page.
+note: This is a web version of an original program, Manchester since 1650, which runs on a JVM with TornadoVM: https://github.com/kotselidis/manchester
+note: The maps and the measured heights come with the page: 184 MB to download. Then your computer needs a while to build the city, about 20 seconds on a fast one.
+note: The page needs several gigabytes of memory, also on the graphics card. That is too much for phones and for small computers.
